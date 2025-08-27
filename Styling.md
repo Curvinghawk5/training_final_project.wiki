@@ -2,7 +2,7 @@ Typography:
 Trap
 
 
-Light Mode:</n>
+Light Mode:</br>
 <img width="90" height="79" alt="image" src="https://github.com/user-attachments/assets/13aa1982-068d-4551-911a-4ba8aa7fd935" />
 #191919
 <img width="107" height="92" alt="image" src="https://github.com/user-attachments/assets/10f45051-0833-4659-91ee-bcc6de6d5d8c" />
